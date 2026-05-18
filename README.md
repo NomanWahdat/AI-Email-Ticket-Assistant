@@ -102,31 +102,28 @@ An intelligent customer support ticket management system powered by AI. Built wi
 > Place your application screenshots inside the `screenshots/` directory and update the paths below.
 
 ### Login Page
-![Login Page](screenshots/login.png)
+![Login Page](screenshots/Login.png)
+
+### Signup Page
+![Signup Page](screenshots/Signup.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### Tickets List
-![Tickets](screenshots/tickets.png)
+![Tickets](screenshots/Tickets.png)
 
 ### Create Ticket
-![Create Ticket](screenshots/create-ticket.png)
-
-### AI-Generated Response
-![AI Response](screenshots/ai-response.png)
+![Create Ticket](screenshots/Create%20Ticket.png)
 
 ### Analytics
-![Analytics](screenshots/analytics.png)
+![Analytics](screenshots/Analytics.png)
 
 ### Activity Feed
-![Activity](screenshots/activity.png)
+![Activity](screenshots/Activity.png)
 
 ### Settings
-![Settings](screenshots/settings.png)
-
-### Help Center
-![Help Center](screenshots/help-center.png)
+![Settings](screenshots/Settings.png)
 
 ---
 

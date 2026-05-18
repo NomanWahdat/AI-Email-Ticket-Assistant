@@ -43,10 +43,20 @@ const Register = () => {
         email: data.email,
         password: data.password,
       });
-      setSuccess('Account created successfully. Redirecting to sign in...');
-      setTimeout(() => navigate('/login'), 1200);
+      setSuccess('Account created successfully. Redirecting...');
+      setTimeout(() => navigate('/dashboard', { replace: true }), 800);
     } catch (err) {
-      setError('Registration failed. Please review the details and try again.');
+      const responseData = err.response?.data;
+      if (responseData) {
+        const messages = [];
+        for (const [field, value] of Object.entries(responseData)) {
+          const items = Array.isArray(value) ? value : [value];
+          messages.push(...items.map((v) => (typeof v === 'string' ? v : JSON.stringify(v))));
+        }
+        setError(messages.join(' ') || 'Registration failed.');
+      } else {
+        setError('Unable to connect to the server. Please try again.');
+      }
     } finally {
       setLoading(false);
     }

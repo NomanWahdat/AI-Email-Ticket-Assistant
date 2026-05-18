@@ -22,7 +22,13 @@ const Login = () => {
       await login(data);
       navigate(location.state?.from?.pathname || '/dashboard', { replace: true });
     } catch (err) {
-      setError('Invalid credentials. Please try again.');
+      const data = err.response?.data;
+      if (data) {
+        const msg = data.error || data.detail || (typeof data === 'object' ? Object.values(data).flat().join(' ') : String(data));
+        setError(msg);
+      } else {
+        setError('Unable to connect to the server. Please try again.');
+      }
     } finally {
       setLoading(false);
     }
